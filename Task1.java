@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 1: sum of digits of n in base b
 public class Task1 {
     static long calls = 0;
 
