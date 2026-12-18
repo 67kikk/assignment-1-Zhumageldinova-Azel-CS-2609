@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 5: mystery (only to check your hand-made answer)
 public class Task5 {
     static long calls = 0;
 
