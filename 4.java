@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 4: G(0) = p, G(1) = q, G(n) = G(n-1) + G(n-2)
 public class Task4 {
     static long calls = 0;
 
