@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 7, variant 1: all binary strings of length n
 public class Task7_v1 {
     static long calls = 0;
 
