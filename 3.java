@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 3: a^n mod m, two ways
 public class Task3 {
     static long callsSlow = 0;
     static long callsFast = 0;
