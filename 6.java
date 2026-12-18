@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 6: Tower of Hanoi
 public class Task6 {
     static long calls = 0;
     static long moves = 0;
@@ -9,12 +8,12 @@ public class Task6 {
 
     static void hanoi(int n, char from, char helper, char to, boolean print) {
         calls++;
-        if (n == 0) return;                          // base case: nothing to move
-        hanoi(n - 1, from, to, helper, print);       // n-1 disks to the helper peg
+        if (n == 0) return;
+        hanoi(n - 1, from, to, helper, print);
         moves++;
         movesOfDisk[n]++;
         if (print) System.out.println("disk " + n + ": " + from + " -> " + to);
-        hanoi(n - 1, helper, from, to, print);       // n-1 disks on top of disk n
+        hanoi(n - 1, helper, from, to, print);
     }
 
     static void reset() {
