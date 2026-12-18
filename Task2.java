@@ -1,7 +1,6 @@
 import java.util.Scanner;
 import java.util.NoSuchElementException;
 
-// Task 2: maximum of an array
 public class Task2 {
     static long calls = 0;
 
