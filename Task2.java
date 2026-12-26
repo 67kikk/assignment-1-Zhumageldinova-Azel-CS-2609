@@ -4,7 +4,6 @@ import java.util.NoSuchElementException;
 public class Task2 {
     static long calls = 0;
 
-    // maximum of the elements a[i], a[i+1], ..., a[last]
     static int maxOfArray(int[] a, int i) {
         calls++;
         if (i == a.length - 1) {            // ..
