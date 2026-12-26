@@ -7,7 +7,7 @@ public class Task2 {
     // maximum of the elements a[i], a[i+1], ..., a[last]
     static int maxOfArray(int[] a, int i) {
         calls++;
-        if (i == a.length - 1) {            // base 
+        if (i == a.length - 1) {            // ..
             return a[i];
         }
         int maxOfRest = maxOfArray(a, i + 1);
